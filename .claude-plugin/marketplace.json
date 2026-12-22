@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "dead-letter",
-      "version": "0.4.16",
+      "version": "0.4.17",
       "description": "Convert .eml and .mbox email to Markdown with YAML front matter, triage folders, and build archive bundles.",
       "category": "productivity",
       "tags": [
@@ -21,8 +21,8 @@
         "source": "git-subdir",
         "url": "https://github.com/BigCactusLabs/dead-letter.git",
         "path": "plugin",
-        "ref": "plugin-v0.4.16",
-        "sha": "e6d2fdeb4cab0c1e460bbb298d2702205cfccabd"
+        "ref": "plugin-v0.4.17",
+        "sha": "d6dbfc68d2e31cfc5e8782aedb22f74bde5e9ab0"
       }
     }
   ]
